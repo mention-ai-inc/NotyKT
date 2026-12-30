@@ -115,7 +115,7 @@ fun SignUpContent(
                 .verticalScroll(rememberScrollState()),
     ) {
         Text(
-            text = stringResource(R.string.text_registration),
+            text = stringResource(R.string.text_welcome),
             style = MaterialTheme.typography.displayLarge,
             color = MaterialTheme.colorScheme.onBackground,
             modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 60.dp, bottom = 16.dp),
